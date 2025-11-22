@@ -1,0 +1,25 @@
+@"
+.build/
+.buildlog
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.log
+.packages
+.pub/
+.pub-cache/
+.pubspec.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins
+android/.gradle
+android/local.properties
+build/
+ios/Pods/
+ios/Runner.xcworkspace/
+.env*
+secrets/*
+credentials/*
+*.keystore
+"@ > .gitignore
